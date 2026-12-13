@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>好きな間取りとインテリア｜一条工務店 小倉展示場 宮田</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:title" content="好きな間取りとインテリア">
+<meta property="og:description" content="好きな写真を押すだけ。近い実例のページをお返しします。">
+<meta property="og:image" content="https://hirokatsu0090-coder.github.io/catalog/sukina/img/og.jpg">
+<style>
+:root{--ink:#1d2421;--sub:#434d48;--sky:#65c3e9;--pale:#e4f1f7;--line:#cfdde4;--pick:#c8321f}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:56px}
+body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.7;padding-bottom:calc(158px + env(safe-area-inset-bottom))}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:"Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;font-weight:600}
+/* いちばん上：写真の空を上にのばして、そこに題を置く */
+.hero{background:var(--sky);overflow:hidden}
+.hero .in{position:relative;max-width:720px;margin:0 auto}
+.hero h1{position:relative;z-index:1;padding:34px 20px 0;font-size:clamp(34px,11.4vw,68px);line-height:1.3;letter-spacing:.02em}
+.hero h1 span{display:block}
+.hero img{margin-top:-7%;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%)}
+.how{padding-top:26px;padding-bottom:30px}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 22px;max-width:480px}
+.steps li{position:relative;text-align:center;font-size:min(13px,3.4vw);font-weight:600;line-height:1.55}
+.steps li+li::before{content:"";position:absolute;left:-17px;top:26px;width:9px;height:9px;border:solid var(--ink);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.fig{height:62px;margin-bottom:9px;display:flex;align-items:center;justify-content:center}
+.fig b{position:relative;display:block;width:min(78px,21vw);outline:3px solid var(--pick)}
+.fig b::before{content:"";position:absolute;right:-9px;top:-9px;width:19px;height:19px;border-radius:50%;background:var(--pick);border:1.5px solid #fff}
+.fig b::after{content:"";position:absolute;right:-2px;top:-5px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(42deg)}
+.fig .btn{background:var(--pick);color:#fff;border-radius:6px;padding:11px 0;width:100%;font-size:min(11px,3vw);line-height:1.4}
+.fig .msg{background:#237a3c;color:#fff;border-radius:14px 14px 3px 14px;padding:9px 0;width:100%;font-size:min(11px,3vw);line-height:1.5}
+.lead{margin-top:18px;font-size:15px}
+.k{display:inline-block}
+.off{font-size:14px;color:var(--sub)}
+.from{margin-top:8px;font-size:14px;font-weight:600}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav div{display:grid;grid-template-columns:1fr 1fr;max-width:720px;margin:0 auto;padding:0 20px}
+nav a{padding:11px 0;text-align:center;font-size:15px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
+nav a[aria-current]{border-color:var(--pick)}
+section{padding:34px 0 14px}
+#g0{background:var(--pale)}
+h2{font-size:27px;line-height:1.4}
+.wall{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;margin-top:16px}
+.card{display:grid;grid-row:span 2;grid-template-rows:subgrid;width:100%;text-align:left;padding:0}
+.card.full{grid-column:1/-1;width:calc(100% + 40px);margin:0 -20px}
+.card.full .meta{padding-left:20px;padding-right:20px}
+.card.side{grid-column:1/-1;grid-row:auto;display:grid;grid-template:auto/1fr 1fr;gap:0 18px;align-items:center}
+.pic{position:relative;display:block;align-self:end}
+/* 選ぶと写真の内側に赤い枠。写真の大きさは変えない */
+.pic::before{content:"";position:absolute;inset:0;border:0 solid var(--pick);z-index:1;transition:border-width .16s}
+.card[aria-pressed=true] .pic::before{border-width:5px}
+.pic::after{content:"";position:absolute;z-index:2;right:10px;top:10px;width:36px;height:36px;border-radius:50%;border:2px solid #fff;background:rgba(29,36,33,.28)}
+.card:not(.full) .pic::after{width:28px;height:28px;right:7px;top:7px}
+.card[aria-pressed=true] .pic::after{background:var(--pick) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 16.5l5 5 9.500-11' fill='none' stroke='%23fff' stroke-width='3.400' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100%;animation:pon .28s}
+@keyframes pon{50%{transform:scale(1.22)}}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:5px 8px;align-items:center;align-content:start;padding:11px 0 28px}
+.side .meta{padding:0 0 10px}
+.no{min-width:30px;height:30px;border-radius:15px;border:2px solid var(--ink);background:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;line-height:1;font-variant-numeric:tabular-nums}
+.card[aria-pressed=true] .no{background:var(--pick);border-color:var(--pick);color:#fff}
+.name{font-weight:700;font-size:15px;line-height:1.4}
+.full .name{font-size:18px}
+.desc{grid-column:1/-1;font-size:13px;color:var(--sub);line-height:1.55}
+.name i,.desc i{font-style:normal;display:inline-block}
+.tray{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--ink);color:#fff;padding:12px 0 calc(12px + env(safe-area-inset-bottom))}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;height:42px;margin-bottom:10px}
+.sum{font-size:15px;font-weight:600;line-height:1.5}
+.cnt{flex:none;font-size:17px}
+.picked{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+.picked::-webkit-scrollbar{display:none}
+.picked img{flex:none;width:auto;height:42px;animation:pon .28s}
+.copy{flex:none;font-size:12px;line-height:1.4;text-align:right;text-decoration:underline;text-underline-offset:3px;padding:4px 0}
+.send{display:block;text-align:center;text-decoration:none;background:var(--pick);color:#fff;font-weight:700;font-size:17px;padding:13px;border-radius:8px}
+.send[aria-disabled=true]{background:#46504b;color:#c6cec9}
+.tray :focus-visible{outline-color:#fff}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="hero"><div class="in"><h1><span>好きな写真を</span><span>押すだけ。</span></h1><img alt="青空の下に建つ、三角屋根の平屋" width="960" height="600" src="img/sky.jpg"></div></div>
+<div class="wrap how">
+<ol class="steps">
+<li><div class="fig" aria-hidden="true"><b><img alt="" width="1100" height="687" src="img/11.jpg"></b></div>好きな写真を<br>いくつでも押す</li>
+<li><div class="fig" aria-hidden="true"><span class="btn">メッセージを<br>開く</span></div>下の赤い<br>ボタンを押す</li>
+<li><div class="fig" aria-hidden="true"><span class="msg">好きな番号<br>2、11</span></div>番号入りの文を<br>そのまま送る</li>
+</ol>
+<p class="lead"><span class="k">選んだ写真に近い実例のページを</span><span class="k">メッセージでお返しします。</span></p>
+<p class="off">写真をもう一度押すと外せます。</p>
+<p class="from">一条工務店 小倉展示場　宮田</p>
+</div>
+</header>
+<nav aria-label="選ぶもの"><div id="nav"></div></nav>
+<main id="main"></main>
+<div class="tray" role="region" aria-label="選んだ写真"><div class="wrap">
+<div class="row"><p class="sum" id="sum">押した写真が、ここに並びます</p><b class="cnt" id="cnt" hidden></b><div class="picked" id="picked" aria-live="polite" hidden></div><button class="copy" id="copy" type="button" hidden></button></div>
+<a class="send" id="send" role="button">番号入りのメッセージを開く</a>
+</div></div>
+<script>
+// 会社の iPhone の番号（ハイフンなし）
+var TEL = "08042892359";
+// [見出し, 上のメニューの名前, [[名前, ひとこと, 置き方]…]]。番号は上から順に 1, 2, 3 …（写真は img/01.jpg から）
+// 置き方：full＝横いっぱい、side＝縦長の写真の右に文字、なし＝2つ並び。「|」は改行してよい所
+var LIST = [
+["どんな間取りが好き？","間取り", [
+ ["平屋","階段のない、ワンフロアの暮らし","full"],
+ ["吹き抜け","見上げるたびに|気持ちいい"],
+ ["子育て","どこにいても|気配がわかる"],
+ ["家事がラク","洗う、干す、しまうが|ひと続き"],
+ ["収納たっぷり","出しっぱなしに|ならない"],
+ ["庭とウッドデッキ","窓の外に、もうひとつのリビング","full"],
+ ["書斎や|趣味の部屋","好きなものに|囲まれる"],
+ ["ペットと|暮らす","家族みんなで|のびのび"],
+ ["二世帯","ほどよい距離で、にぎやかに","full"],
+ ["3階建て","限られた土地でも|広く暮らす","side"]]],
+["どんな部屋が好き？","インテリア", [
+ ["北欧風","光と木のぬくもりに包まれる部屋","full"],
+ ["シンプル|モダン","白をベースに|木をひとさじ"],
+ ["木の|ナチュラル","明るい木で|すっきりと"],
+ ["和モダン","濃い木の床と、くつろげる畳","full"],
+ ["ホテルライク","黒とグレーで|すっきり"],
+ ["ヴィンテージ","深い色の木と|味のある家具"],
+ ["グリーンのある部屋","植物と一緒に暮らす","full"],
+ ["カフェ風","長居したくなる|ダイニング"],
+ ["白と水色","海辺のような|さわやかさ"]]]
+];
+var KEY="sukina-pick-19", pick=[], names={}, n=0;
+try{pick=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+var $=function(i){return document.getElementById(i)};
+// 写真の縦横（読み込む前から場所を空けておくため）
+var S={1:[960,550],2:[1100,687],4:[582,339],5:[740,450],7:[960,550],8:[960,550],9:[1100,597],10:[590,848],11:[1100,687],13:[1100,687],14:[1100,687],17:[1100,687]};
+function src(no){return "img/"+("0"+no).slice(-2)+".jpg"}
+function ph(t){return t.split("|").map(function(x){return "<i>"+x+"</i>"}).join("")}
+LIST.forEach(function(g,gi){
+  var a=document.createElement("a"); a.href="#g"+gi; a.textContent=g[1]; $("nav").appendChild(a);
+  var s=document.createElement("section"); s.id="g"+gi;
+  s.innerHTML='<div class="wrap"><h2>'+g[0]+'</h2><div class="wall"></div></div>';
+  g[2].forEach(function(b){
+    var no=++n, z=S[no]||[960,600]; names[no]=b[0].replace("|","");
+    var el=document.createElement("button"); el.type="button"; el.className="card "+(b[2]||""); el.dataset.no=no;
+    el.innerHTML='<span class="pic"><img alt="" width="'+z[0]+'" height="'+z[1]+'" src="'+src(no)+'"></span><span class="meta"><span class="no">'+no+'</span><span class="name">'+ph(b[0])+'</span><span class="desc">'+ph(b[1])+'</span></span>';
+    el.onclick=function(){var i=pick.indexOf(no); if(i<0)pick.push(no); else pick.splice(i,1); draw(i<0)};
+    s.querySelector(".wall").appendChild(el);
+  });
+  $("main").appendChild(s);
+});
+pick=pick.filter(function(x){return names[x]});
+function body(){return "好きな間取りとインテリアです。番号："+pick.slice().sort(function(a,b){return a-b}).map(function(x){return x+"（"+names[x]+"）"}).join("、")}
+function draw(added){
+  try{localStorage.setItem(KEY,JSON.stringify(pick))}catch(e){}
+  document.querySelectorAll(".card").forEach(function(b){b.setAttribute("aria-pressed",pick.indexOf(+b.dataset.no)>=0)});
+  var c=pick.length, s=$("send"), p=$("picked");
+  // 下の帯に、選んだ写真を並べる（変わった分だけ足し引きする）
+  [].slice.call(p.children).forEach(function(i){if(pick.indexOf(+i.dataset.no)<0)i.remove()});
+  pick.forEach(function(no){
+    if(p.querySelector('[data-no="'+no+'"]'))return;
+    var i=new Image(); i.src=src(no); i.alt=names[no]; i.dataset.no=no; p.appendChild(i);
+  });
+  $("sum").hidden=!!c; $("cnt").hidden=!c; $("cnt").textContent=c+"枚"; p.hidden=!c; if(added)p.scrollLeft=p.scrollWidth;
+  $("copy").hidden=!c; $("copy").innerHTML="開かないときは<br>番号をコピー";
+  s.setAttribute("aria-disabled",!c);
+  if(c)s.href="sms:"+TEL+(/iPhone|iPad|Macintosh/.test(navigator.userAgent)?"?&":"?")+"body="+encodeURIComponent(body());
+  else s.removeAttribute("href");
+}
+$("copy").onclick=function(){
+  var b=this;
+  navigator.clipboard.writeText(body()).then(function(){b.innerHTML="コピーしました<br>返信に貼れます"},function(){b.textContent="コピーできませんでした"});
+};
+draw();
+function here(){
+  var now=$("g1").getBoundingClientRect().top<200?1:0;
+  [].forEach.call($("nav").children,function(a,i){if(i==now)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")});
+}
+addEventListener("scroll",here,{passive:true}); here();
+</script>
+</body>
+</html>
