@@ -50,7 +50,7 @@ h2{font-size:27px;line-height:1.4}
 .card{display:grid;grid-row:span 2;grid-template-rows:subgrid;width:100%;text-align:left;padding:0}
 .card.full{grid-column:1/-1;width:calc(100% + 40px);margin:0 -20px}
 .card.full .meta{padding-left:20px;padding-right:20px}
-.card.side{grid-column:1/-1;grid-row:auto;display:grid;grid-template:auto/1fr 1fr;gap:0 18px;align-items:center}
+.card.side{grid-column:1/-1;grid-row:auto;display:grid;grid-template:auto/1fr 1fr;gap:0 18px;align-items:center;margin-bottom:26px}
 .pic{position:relative;display:block;align-self:end}
 /* 選ぶと写真の内側に赤い枠。写真の大きさは変えない */
 .pic::before{content:"";position:absolute;inset:0;border:0 solid var(--pick);z-index:1;transition:border-width .16s}
@@ -87,9 +87,9 @@ h2{font-size:27px;line-height:1.4}
 <div class="hero"><div class="in"><h1><span>好きな写真を</span><span>押すだけ。</span></h1><img alt="青空の下に建つ、三角屋根の平屋" width="960" height="600" src="img/sky.jpg"></div></div>
 <div class="wrap how">
 <ol class="steps">
-<li><div class="fig" aria-hidden="true"><b><img alt="" width="1100" height="687" src="img/11.jpg"></b></div>好きな写真を<br>いくつでも押す</li>
+<li><div class="fig" aria-hidden="true"><b><img alt="" width="1100" height="687" src="img/12.jpg?v=2"></b></div>好きな写真を<br>いくつでも押す</li>
 <li><div class="fig" aria-hidden="true"><span class="btn">メッセージを<br>開く</span></div>下の赤い<br>ボタンを押す</li>
-<li><div class="fig" aria-hidden="true"><span class="msg">好きな番号<br>2、11</span></div>番号入りの文を<br>そのまま送る</li>
+<li><div class="fig" aria-hidden="true"><span class="msg">好きな番号<br>4、12</span></div>番号入りの文を<br>そのまま送る</li>
 </ol>
 <p class="lead"><span class="k">選んだ写真に近い実例のページを</span><span class="k">メッセージでお返しします。</span></p>
 <p class="off">写真をもう一度押すと外せます。</p>
@@ -110,6 +110,8 @@ var TEL = "08042892359";
 var LIST = [
 ["どんな間取りが好き？","間取り", [
  ["平屋","階段のない、ワンフロアの暮らし","full"],
+ ["2階建て","家族の時間も、ひとりの時間も","full"],
+ ["3階建て","限られた土地でも|広く暮らす","side"],
  ["吹き抜け","見上げるたびに|気持ちいい"],
  ["子育て","どこにいても|気配がわかる"],
  ["家事がラク","洗う、干す、しまうが|ひと続き"],
@@ -117,8 +119,7 @@ var LIST = [
  ["庭とウッドデッキ","窓の外に、もうひとつのリビング","full"],
  ["書斎や|趣味の部屋","好きなものに|囲まれる"],
  ["ペットと|暮らす","家族みんなで|のびのび"],
- ["二世帯","ほどよい距離で、にぎやかに","full"],
- ["3階建て","限られた土地でも|広く暮らす","side"]]],
+ ["二世帯","ほどよい距離で、にぎやかに","full"]]],
 ["どんな部屋が好き？","インテリア", [
  ["北欧風","光と木のぬくもりに包まれる部屋","full"],
  ["シンプル|モダン","白をベースに|木をひとさじ"],
@@ -130,12 +131,12 @@ var LIST = [
  ["カフェ風","長居したくなる|ダイニング"],
  ["白と水色","海辺のような|さわやかさ"]]]
 ];
-var KEY="sukina-pick-19", pick=[], names={}, n=0;
+var KEY="sukina-pick-20", pick=[], names={}, n=0;
 try{pick=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
 var $=function(i){return document.getElementById(i)};
 // 写真の縦横（読み込む前から場所を空けておくため）
-var S={1:[960,550],2:[1100,687],4:[582,339],5:[740,450],7:[960,550],8:[960,550],9:[1100,597],10:[590,848],11:[1100,687],13:[1100,687],14:[1100,687],17:[1100,687]};
-function src(no){return "img/"+("0"+no).slice(-2)+".jpg"}
+var S={1:[960,550],2:[960,550],3:[590,848],4:[1100,687],6:[582,339],7:[740,450],9:[960,550],10:[960,550],11:[1100,597],12:[1100,687],14:[1100,687],15:[1100,687],18:[1100,687]};
+function src(no){return "img/"+("0"+no).slice(-2)+".jpg?v=2"}
 function ph(t){return t.split("|").map(function(x){return "<i>"+x+"</i>"}).join("")}
 LIST.forEach(function(g,gi){
   var a=document.createElement("a"); a.href="#g"+gi; a.textContent=g[1]; $("nav").appendChild(a);
